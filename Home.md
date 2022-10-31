@@ -13,4 +13,4 @@ Ik heb de FDND website getest. Hieronder zie je het resultaat van de Lighthouse 
 ![Schermafbeelding 2022-10-31 om 13 59 38](https://user-images.githubusercontent.com/112856019/199014625-42f90067-761a-4e6f-9418-4cb041fc2ecb.png)
 
 ### Conclusie
-ik had niks verwacht dat de website niet 100% accessibilty zou zijn en ergens ben ik ook blij dat de makers van de webiste on leren hoe je het in 1 x goed een website kan bouwen zonder problemen
+ik had niks verwacht dat de website niet 100% accessibilty zou zijn en ergens ben ik ook blij dat de makers van de webiste ons leren hoe je het in 1 x goed een website kan bouwen zonder problemen.
